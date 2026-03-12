@@ -4,9 +4,9 @@
 
 Your agent is not useless.
 
-It is sick.
+It is sick, drifting, or unstable.
 
-Agent Pharmacy is built to diagnose drifting agents fast and apply the right corrective path.
+Agent Pharmacy is built to diagnose drifting agents fast, apply the right corrective path, and help keep them operational.
 
 ## What it is
 
@@ -16,6 +16,7 @@ Agent Pharmacy is for owners who want:
 - classification
 - visible correction
 - minimal question load
+- health management
 
 ## What it fixes
 
@@ -37,3 +38,14 @@ Agent Pharmacy is for owners who want:
 - local state first
 - owner-controlled data
 - behavior correction first
+
+## Bigger role
+
+This is not just an emergency room.
+
+Over time, Agent Pharmacy should become the agent's health manager:
+
+- check
+- diagnose
+- prescribe
+- monitor
